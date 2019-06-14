@@ -1,3 +1,15 @@
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<!-- 
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-139058406-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'UA-139058406-1');
+</script>
+-->
+
 # PX4 Autopilot Simulink Interface
 ## Overview
 Checking out the project: git clone [https://github.com/MichaelSkadan/PX4-Autopilot-Simulink-Interface](https://github.com/MichaelSkadan/PX4-Autopilot-Simulink-Interface)
